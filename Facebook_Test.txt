@@ -3,3 +3,4 @@
 3. design the code
 4. develop the code
 5. Test the code
+6. Deploy the code
